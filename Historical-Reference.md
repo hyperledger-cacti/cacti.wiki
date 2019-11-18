@@ -11,7 +11,7 @@
   - [Plugins](#plugins)
     - [On-chain Logic](#on-chain-logic)
     - [Connector](#connector)
-  - [Future Work](#future-work-1)
+  - [Future Work](#future-work)
     - [Interoperability Use Cases](#interoperability-use-cases)
     - [Identity System](#identity-system)
     - [Confidential Federation](#confidential-federation)
@@ -19,7 +19,7 @@
 
 ## Original README
 
-> A connector-less approach to the non-fungible asset interoperability problem in permissionned distributed ledgers
+> A connector-less approach to the non-fungible asset interoperability problem in permissioned distributed ledgers
 
 Federation for Interop provides for data transfer across different permissioned
 distributed ledgers without connectors or middleman.
@@ -41,12 +41,12 @@ rules and protocols on the data they are sharing on a case-to-case basis.
 This document will provide a quick overview of:
 
 - [Transfer validator role](#transfer-validator)
-- [Export & Import mechanism](#export-import)
+- [Export & Import mechanism](#export--import)
 - [Simple asset transfer example](#simple-asset-transfer)
 - [Blockchain plugins](#plugins)
 - [Future work](#future-work)
 
-If you prefer to get started right away: [simple asset transfer setup](../tutorials/simple-asset-transfer.md)
+If you prefer to get started right away: [simple asset transfer setup](https://github.com/hyperledger-labs/blockchain-integration-framework/blob/master/docs/tutorials/simple-asset-transfer.md) 
 
 ### Transfer validator
 
@@ -132,7 +132,6 @@ can be implemented based on the local rules of the ledger.
 For example, proving that a certain asset is 'owned' by a specific
 Blockchain participant may be implemented differently
 depending on the technology and existing custom logic on the ledger.
-See [how to extend the verification logic](../tutorials/data-check.md) for more information.
 
 We plan to implement high-level data protocol to cover the main interoperability
 use cases (proof of ownership, asset transfer...).
@@ -172,7 +171,7 @@ See [the JPM Quorum plugin](#quorum-plugin) and
 
 ### Simple Asset Transfer
 
-See [simple asset transfer setup](../tutorials/simple-asset-transfer.md) for more information.
+See [simple asset transfer setup](https://github.com/hyperledger-labs/blockchain-integration-framework/blob/master/docs/tutorials/simple-asset-transfer.md) for more information.
 
 ### Plugins
 
@@ -186,8 +185,8 @@ Plugin contains two on-chain logic pieces to enable imports in distributed ledge
 - Foreign Validator identity and public key management
 - Foreign proof verification against stored identities
 
-See [Fabric on-chain documentation](../../examples/simple-asset-transfer/fabric/contracts/README.md)
-and [Quorum on-chain documentation](../../examples/simple-asset-transfer/quorum/contracts/README.md)
+See [Fabric on-chain documentation](https://github.com/hyperledger-labs/blockchain-integration-framework/tree/master/examples/simple-asset-transfer/fabric/contracts/README.md)
+and [Quorum on-chain documentation](https://github.com/hyperledger-labs/blockchain-integration-framework/tree/master/examples/simple-asset-transfer/quorum/contracts/README.md)
 for more information. Note: contracts are located under the example folder for now.
 
 #### Connector
@@ -196,11 +195,10 @@ The connector class is an helper component defining how to communicate with the 
 The connectors point to two different part of the on-chain logic:
 
 - Import logic: foreign validator identity and proof verification (see above)
-- Base logic: custom logic of the local ledger (see [the example](../tutorials/simple-asset-transfer.md)).
+- Base logic: custom logic of the local ledger (see [the example](https://github.com/hyperledger-labs/blockchain-integration-framework/blob/master/docs/tutorials/simple-asset-transfer.md)).
     Plugin connectors are using the provided Fabric SDK and a custom Quorum API,
     they can be modified and extended to perfectly fit the use case
-    and integration layers of the local ledger,
-    see [how to extend connectors](../tutorials/connector.md) for more information.
+    and integration layers of the local ledger to extend connectors
 
 ### Future Work
 
