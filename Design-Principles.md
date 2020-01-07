@@ -1,1 +1,1 @@
-Welcome to the blockchain-integration-framework wiki!
+We mastered the [design principles in Google Docs](https://docs.google.com/document/d/1oCF7q_or7EWlVEmCMYuGU3ksKrNjHf07pSTrviRfktk/edit?pli=1) for easier feedback during "Request for Comment" period.  It will eventually be migrated into this repos Github pages
